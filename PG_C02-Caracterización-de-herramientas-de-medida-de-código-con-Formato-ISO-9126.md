@@ -1,4 +1,4 @@
-# Bienvenido a las tareas colaborativas de calidad y medidas del software
+Bienvenido a las tareas colaborativas de calidad y medidas del software
 # Objetivos específicos
 * Definir un conjunto de medidas para caracterizar herramientas software
 * Formalizar la definición de medidas con el formato de ISO 9126
