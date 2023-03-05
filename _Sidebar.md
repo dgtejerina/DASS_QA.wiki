@@ -2,4 +2,5 @@
 * [Objetivos y requisitos](https://github.com/dgtejerina/DASS_QA/wiki/PG_C02_Objetivos-y-requisitos)
 * [Enunciado](https://github.com/dgtejerina/DASS_QA/wiki/PG_C02_Enunciado)
 * Resultados obtenidos por los estudiantes
+* > [PG_C02_Definición_Métricas_ISO9126](https://github.com/dgtejerina/DASS_QA/wiki/PG_C02_Definici%C3%B3n_M%C3%A9tricas_ISO9126)
 
