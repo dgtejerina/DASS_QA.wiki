@@ -1,1 +1,1 @@
-Welcome to the DASS_QA wiki!
+Bienvenido a las tareas colaborativas de calidad y medidas del software
