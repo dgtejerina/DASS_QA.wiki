@@ -28,6 +28,20 @@ Fuente de medición | Revisión de la última versión de la herramienta y su do
 
 <!--EndFragment-->
 
+<!--StartFragment-->
+
+Nombre medida 3 | Herramienta independiente o sólo accesible desde servicio (Desktop|Cloud)
+-- | --
+Propósito | ¿Qué modelo de acceso ofrece la herramienta?
+Método de aplicación | Comprobar si la herramienta soporta acceso local (Desktop), nube(cloud) o ambos.
+Medición fórmula |  Aplicación de Desktop/Cloud.
+Interpretación | Mejor si soporta ambos tipos.
+Tipo escala | Nominal.
+Tipo medida | 3 Valores: Desktop, Cloud, ambos.
+Fuente de medición | Revisión de la última versión de la herramienta y su documentación.
+
+<!--EndFragment-->
+
 </body>
 </html>
 
