@@ -30,7 +30,7 @@ Fuente de medición | Revisión de la última versión de la herramienta y su do
 
 <!--StartFragment-->
 
-Nombre medida 3 | Herramienta independiente o sólo accesible desde servicio (Desktop|Cloud)
+Nombre medida 3 | Herramienta independiente o sólo accesible desde servicio (Desktop,Cloud)
 -- | --
 Propósito | ¿Qué modelo de acceso ofrece la herramienta?
 Método de aplicación | Comprobar si la herramienta soporta acceso local (Desktop), nube(cloud) o ambos.
@@ -39,6 +39,20 @@ Interpretación | Mejor si soporta ambos tipos.
 Tipo escala | Nominal.
 Tipo medida | 3 Valores: Desktop, Cloud, ambos.
 Fuente de medición | Revisión de la última versión de la herramienta y su documentación.
+
+<!--EndFragment-->
+
+<!--StartFragment-->
+
+Nombre medida 4 | Número de métricas de código que calcula.
+-- | --
+Propósito | ¿Cuantas métricas diferentes para medir la calidad del código pueden emplearse en la herramienta?
+Método de aplicación | Obtiene, mediante conteo, el total de métricas soportadas por la herramienta.
+Medición fórmula |  NM = Número de métricas soportadas. M = Métrica.
+Interpretación | 0 <= NM. Será mejor cuanto mayor sea el valor de NM.
+Tipo escala | Absoluta
+Tipo medida | NM = count M
+Fuente de medición | Disponible consultando la documentación de la herramienta en función de la versión.
 
 <!--EndFragment-->
 
