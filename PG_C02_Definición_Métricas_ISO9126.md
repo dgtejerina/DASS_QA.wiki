@@ -56,6 +56,20 @@ Fuente de medición | Disponible consultando la documentación de la herramienta
 
 <!--EndFragment-->
 
+<!--StartFragment-->
+
+Nombre medida 5 | Número de características ISO 9126
+-- | --
+Propósito | ¿Cuantas características definidas en el estándar ISO 9126 pueden comprobarse en la herramienta?
+Método de aplicación | Contar el total de características soportadas
+Medición fórmula |  NC = Número de características soportadas. C = Característica
+Interpretación | 0 <= NC. Cuántas más características se puedan comprobar mejor
+Tipo escala | Absoluta
+Tipo medida | NC = count C
+Fuente de medición | Revisión de la última versión de la herramienta y su documentación.
+
+<!--EndFragment-->
+
 </body>
 </html>
 
