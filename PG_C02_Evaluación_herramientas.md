@@ -8,7 +8,7 @@ Nº Lenguajes soportados | 45 | 15 | 11 | x
 Integración repositorios | 3 | 3 | 1 (GitHub) | x
 Servicio | Cloud | Cloud | Cloud | x
 Nº métricas de código | 9 | 5 | 10 | x
-Nº características | 4 | 1 (Mantenibilidad)| x | x
+Nº características | 4 | 1 (Mantenibilidad)| 1 (Mantenibilidad) | x
 Configuración de reglas de análisis | Si | Si | Sí | x
 Badges | Si | Si | Sí | x
 Reportes | No | Si (instalados aparte y solo determinados lenguajes) | Sí | x
