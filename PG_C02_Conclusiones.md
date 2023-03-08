@@ -18,7 +18,8 @@ En cuanto a las métricas que utiliza, a priori no son muy completas, pero puede
 Por defecto no trae reportes de cobertura de test, pero se pueden agregar mediante plugins para los siguientes lenguajes:
 - **Ruby** - [ruby-test-reporter](https://github.com/codeclimate/ruby-test-reporter)
 - **Javascript/Typescript** - [javascript-test-reporter.](https://github.com/codeclimate/javascript-test-reporter)
-- **Golang** - Mediante el propio set de herramientas del lenguaje. Para subirlo a la plataforma requerirá hacer uso de la integración Javascript/Typescript. [Instrucciones detalladas](https://hub.codebeat.co/docs/test-coverage-reports#section-setting-up-for-go)
+- **Golang** - Mediante el propio set de herramientas del lenguaje. Para subirlo a la plataforma requerirá hacer uso de la integración Javascript/Typescript. [Instrucciones detalladas](https://hub.codebeat.co/docs/test-coverage-reports#section-setting-up-for-go).
+
 También permite añadir un badge al repositorio que indica el nivel de calidad, aunque esto se debe hacer de forma manual, no se integra con github.
 
 ### Conclusiones Code Climate
