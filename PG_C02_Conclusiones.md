@@ -6,8 +6,9 @@ Algunas de las ventajas de esta herramienta es que soporta un gran número de le
 
 A la hora de generar la cobertura hemos tenido que configurar workflows y habilitar variables de entorno tanto en GitHub como en la herramienta.
 
-La herramienta nos permite configurar reglas para analizar.
+La herramienta nos permite configurar reglas para analizar código de multitud de lenguajes(pudiendo seleccionar varios a la vez para el proyecto).
 
+Codacy es gratuito para proyectos públicos de código abierto y tiene un plan pago para repositorios privados (donde se aportan algunas caracteristicas adicionales).
 
 ### Conclusiones Codebeat
 
