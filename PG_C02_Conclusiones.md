@@ -15,7 +15,11 @@ Se trata de una herramienta tipo web que no dispone de versión de escritorio. S
 
 En cuanto a las métricas que utiliza, a priori no son muy completas, pero pueden ser suficientes para proyectos que no requieran de mucho detalle, priorizando su facilidad de uso. Tenemos análisis de complejidad ciclomática , complejidad total, líneas de código, número de funciones y número de instancias de variables. Todo esto lo utiliza para reflejar una puntuación de calidad de referencia, el GPAs, que estará entre 0 y 5, siendo 0 lo peor y 5 lo mejor. También ofrece una medición de las funciones que realiza una pieza de código, el Assignment Branch Condition (ABC), número de asignaciones, número de funciones o métodos y número de condiciones |ABC| = sqrt((A*A)+(B*B)+(C*C)).  
 
-Por defecto no trae reportes de cobertura de test, pero se pueden agregar mediante plugins [ruby-test-reporter](https://github.com/codeclimate/ruby-test-reporter) and [javascript-test-reporter.](https://github.com/codeclimate/javascript-test-reporter) También permite añadir un badge al repositorio que indica el nivel de calidad, aunque esto se debe hacer de forma manual, no se integra con github.
+Por defecto no trae reportes de cobertura de test, pero se pueden agregar mediante plugins para los siguientes lenguajes:
+- **Ruby** [ruby-test-reporter](https://github.com/codeclimate/ruby-test-reporter)
+- **Javascript/Typescript** [javascript-test-reporter.](https://github.com/codeclimate/javascript-test-reporter)
+- **Golang**, mediante el propio set de herramientas del lenguaje. Para subirlo a la plataforma requerirá hacer uso de la integración Javascript/Typescript. Instrucciones detalladas](https://hub.codebeat.co/docs/test-coverage-reports#section-setting-up-for-go)
+También permite añadir un badge al repositorio que indica el nivel de calidad, aunque esto se debe hacer de forma manual, no se integra con github.
 
 ### Conclusiones Code Climate
 
