@@ -49,4 +49,6 @@ De forma similar a otras herramientas, nos permite enlazar nuestro análisis con
 
 En definitiva, nos encontramos con una herramienta completa y de fácil uso e integración, gratuita para distribuciones Open Source, aunque se agradecería compatibilidad con otros repositorios git (GitLab, BitBucket...) e implementación de otras características recogidas en el ISO 9126 (funcionalidad, confiabilidad, eficiencia, portabilidad y satisfacción).
 
+Respecto a la exhaustiva conclusión y análisis de dicha herramienta me gustaría añadir que dicha herramienta  ofrece un servicio freenium el cual permite la integración de repositorios públicos de GitHub (únicamente repositorios nuestros por lo que si queremos analizar otro repositorio necesitaremos realizar un fork) pero que añadirá un coste para analizar los repositorios privados ya que estos normalmente se emplean para negocios. También ofrece una prueba de 14 días de la versión completa.
+
 ### Conclusiones SonarQube
