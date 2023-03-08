@@ -26,5 +26,27 @@ Por defecto no trae reportes de cobertura de test, pero se pueden agregar median
 También permite añadir un badge al repositorio que indica el nivel de calidad, aunque esto se debe hacer de forma manual, no se integra con github.
 
 ### Conclusiones Code Climate
+Code Climate es una herramienta basada en **cloud** que analiza nuestro código en busca de algunos problemas comunes, como la duplicidad, pudiendo resaltar puntos de mejora.
+
+Se encuentra integrado con GitHub, pudiendo enlazar nuestras cuentas, así como seleccionar aquel que más nos interese. 
+Desde la ventana principal, una vez compilado el código de nuestro repositorio, revisará el mismo otorgándonos una calificación de A-F, en función de los parámetros que hayamos configurado.
+
+Las métricas por defecto son:
+*  Número de argumentos en los métodos
+*  Lógica difusa
+*  Líneas de código.
+*  Identificación de bloques idénticos de código
+*  Complejidad de los métodos
+*  Número de métodos
+*  Tamaño de los métodos
+*  Estructuras de control de flujo.
+*  Número de sentencias de retorno.
+*  Número de fragmentos de código similares.
+
+Además de las características de **mantenibilidad** y análisis descritas, nos provee opcionalmente de un análisis de cobertura de código por parte de las pruebas - [Test Coverage](https://docs.codeclimate.com/docs/getting-started-test-coverage), así como de informes exhaustivos en el código acerca de los problemas encontrados y estadísticas que resumen la evolución de nuestro desarrollo en función de las medidas de calidad estudiadas.
+
+De forma similar a otras herramientas, nos permite enlazar nuestro análisis con el fichero README.md del repositorio a partir de un _badge_, así como recurrir a herramientas de terceros (GitLab Merge, GitHub Issues, Campfire, Asana...).
+
+En definitiva, nos encontramos con una herramienta completa y de fácil uso e integración, gratuita para distribuciones Open Source, aunque se agradecería compatibilidad con otros repositorios git (GitLab, BitBucket...) e implementación de otras características recogidas en el ISO 9126 (funcionalidad, confiabilidad, eficiencia, portabilidad y satisfacción).
 
 ### Conclusiones SonarQube
