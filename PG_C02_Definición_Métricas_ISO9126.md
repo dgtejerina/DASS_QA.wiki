@@ -84,6 +84,19 @@ Fuente de medición | Documentación de la herramienta.
 
 <!--EndFragment-->
 
+<!--StartFragment-->
+
+Nombre medida 7 | Exportación de resultados
+-- | --
+Propósito | ¿La Herramienta permite la exportación de los resultados del análisis?
+Método de aplicación | Comprobar si la herramienta soporta la exportación de los resultados.
+Medición fórmula | X = Verdadero o Falso.
+Interpretación | X = Verdadero, permite exportarlos. -X = Falso, no permite exportarlos.
+Tipo escala | Verdadero o Falso
+Tipo medida | Nominal
+Fuente de medición | Revisión de la última versión de la herramienta y su documentación.
+
+<!--EndFragment-->
 </body>
 </html>
 
