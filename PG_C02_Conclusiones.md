@@ -8,6 +8,8 @@ A la hora de generar la cobertura hemos tenido que configurar workflows y habili
 
 La herramienta nos permite configurar reglas para analizar código de multitud de lenguajes(pudiendo seleccionar varios a la vez para el proyecto).
 
+No dispone de una forma de exportar los resultados fuera de su entorno(al menos en la versión gratuita), pero su interfaz es bastante intuitiva por lo que visualizarlos en ella es bastante cómodo.
+
 Codacy es gratuito para proyectos públicos de código abierto y tiene un plan pago para repositorios privados (donde se aportan algunas caracteristicas adicionales).
 
 ### Conclusiones Codebeat
