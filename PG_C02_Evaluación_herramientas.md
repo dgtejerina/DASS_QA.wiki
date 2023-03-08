@@ -11,7 +11,7 @@ Nº métricas de código | x | 5 | x | x
 Nº características | x | 1 (Mantenibilidad)| x | x
 Configuración de reglas de análisis | Si | Si | x | x
 Badges | Si | Si | x | x
-Reportes | No | Si (instalados aparte) | x | x
+Reportes | No | Si (instalados aparte y solo determinados lenguajes) | x | x
 Autenticación | Si | Si | x | x
 
 <!--EndFragment-->
