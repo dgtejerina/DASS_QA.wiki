@@ -2,7 +2,7 @@
 <body>
 <!--StartFragment-->
 
- _ | [Codacy](http:\enlace vídeo estudiante) | [Codebeat-rmi0012](https://universidaddeburgos-my.sharepoint.com/:v:/g/personal/rmi0012_alu_ubu_es/EaPpz7ttqSZNmteZr5lkjFwBUU8GNwlamUtFHU0zwOFi9Q?e=mFgP7Y)|[Codebeat-jmr1006] (https://universidaddeburgos-my.sharepoint.com/personal/jmr1006_alu_ubu_es/_layouts/15/stream.aspx?id=%2Fpersonal%2Fjmr1006%5Falu%5Fubu%5Fes%2FDocuments%2FMontoyaRamirezJoseJesus%2DCodebeat%2Emp4&ga=1) | [Code Climate](https://web.microsoftstream.com/video/6a307410-63e6-40ed-88bf-57420175fa95) | [SonarQube](http:\enlace vídeo estudiante)
+ _ | [Codacy](http:\enlace vídeo estudiante) | [Codebeat-rmi0012](https://universidaddeburgos-my.sharepoint.com/:v:/g/personal/rmi0012_alu_ubu_es/EaPpz7ttqSZNmteZr5lkjFwBUU8GNwlamUtFHU0zwOFi9Q?e=mFgP7Y) [Codebeat-jmr1006](https://universidaddeburgos-my.sharepoint.com/personal/jmr1006_alu_ubu_es/_layouts/15/stream.aspx?id=%2Fpersonal%2Fjmr1006%5Falu%5Fubu%5Fes%2FDocuments%2FMontoyaRamirezJoseJesus%2DCodebeat%2Emp4&ga=1) | [Code Climate](https://web.microsoftstream.com/video/6a307410-63e6-40ed-88bf-57420175fa95) | [SonarQube](http:\enlace vídeo estudiante)
 -- | -- | -- | -- | -- |
 Nº Lenguajes soportados | 45 | 15 | 11 | x
 Integración repositorios | 3 | 3 | 1 (GitHub) | x
