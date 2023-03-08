@@ -97,6 +97,20 @@ Tipo medida | Nominal
 Fuente de medición | Revisión de la última versión de la herramienta y su documentación.
 
 <!--EndFragment-->
+
+<!--StartFragment-->
+
+Nombre medida 8 | Número de indicadores gráficos con los que trabaja
+-- | --
+Propósito | ¿Cuántos indicadores gráficos definidas en el estándar ISO 9126 pueden comprobarse en la herramienta?
+Método de aplicación | Contar el total de indicadores gráficos soportados
+Medición fórmula |  NI = Número de indicadores soportados. I = Indicador gráfico
+Interpretación | 0 <= NI. Cuantos más indicadores gráficos se puedan comprobar mejor
+Tipo escala | Absoluta
+Tipo medida | NI = count I
+Fuente de medición | Revisión de la última versión de la herramienta y su documentación.
+
+<!--EndFragment-->
 </body>
 </html>
 
