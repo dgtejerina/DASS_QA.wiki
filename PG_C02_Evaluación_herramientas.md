@@ -14,6 +14,7 @@
 8- Badges | Si | Si | Sí | x
 9- Autenticación | Si | Si | Sí | x
 10- Idioma | No | No | No | No 
+11- Detección de errores | Si | Si | Si | Si
 
 <!--EndFragment-->
 </body>
