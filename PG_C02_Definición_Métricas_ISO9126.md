@@ -139,6 +139,20 @@ Tipo medida | Nominal
 Fuente de medición | Documentación y de forma empírica.
 
 <!--EndFragment-->
+
+<!--StartFragment-->
+
+Nombre medida 11 | Detección de errores
+-- | --
+Propósito | ¿La Herramienta detecta errores en el código?
+Método de aplicación | Comprobar si la herramienta detecta errores en el código
+Medición fórmula | X = Verdadero o Falso.
+Interpretación | X = Verdadero, detecta errores -X = Falso, no detecta errores.
+Tipo escala | Verdadero o Falso
+Tipo medida | Nominal
+Fuente de medición | Documentación de la herramienta
+
+<!--EndFragment-->
 </body>
 </html>
 
