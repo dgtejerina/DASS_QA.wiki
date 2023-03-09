@@ -111,6 +111,20 @@ Tipo medida | NI = count I
 Fuente de medición | Revisión de la última versión de la herramienta y su documentación.
 
 <!--EndFragment-->
+
+<!--StartFragment-->
+
+Nombre medida 9 | Autenticación
+-- | --
+Propósito | ¿La Herramienta requiere de autenticación para realizar el análisis?
+Método de aplicación | Comprobar si la herramienta requiere de autenticación para evaluar el repositorio.
+Medición fórmula | X = Verdadero o Falso.
+Interpretación | X = Verdadero, lo requiere -X = Falso, no lo requiere.
+Tipo escala | Verdadero o Falso
+Tipo medida | Nominal
+Fuente de medición | Documentación y de forma empírica.
+
+<!--EndFragment-->
 </body>
 </html>
 
