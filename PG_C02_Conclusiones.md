@@ -1,6 +1,6 @@
 ### Conclusiones Codacy
 
-Codacy es una herramienta que nos permite analizar nuestro código para mejorar la calidad de nuestro código, corrigiendo errores, limpiando duplicidades y facilitándonos de manera sencilla la lectura.
+Codacy es una herramienta que nos permite analizar nuestro código para mejorar la calidad de nuestro código, mostrando errores, duplicidades, brechas de seguridad, etc. permitiéndonos así corregirlos o ignorarlos según queramos. Todo esto lo muestra de una manera sencilla, que facilita la lectura de errores y la incorporación de filtros hace que podamos _ir al grano_.
 
 Algunas de las ventajas de esta herramienta es que soporta un gran número de lenguajes y se integra con facilidad con repositorios como GitHub, GitLab o Bitbucket, permitiéndonos una cobertura bastante amplia.
 
