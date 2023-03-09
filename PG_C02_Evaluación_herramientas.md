@@ -13,6 +13,7 @@
 7- Reportes | No | Si (instalados aparte y solo determinados lenguajes) | Sí | x
 8- Badges | Si | Si | Sí | x
 9- Autenticación | Si | Si | Sí | x
+10- Idioma | No | x | x | x
 
 <!--EndFragment-->
 </body>
