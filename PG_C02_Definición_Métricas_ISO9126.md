@@ -125,6 +125,20 @@ Tipo medida | Nominal
 Fuente de medición | Documentación y de forma empírica.
 
 <!--EndFragment-->
+
+<!--StartFragment-->
+
+Nombre medida 10 | Idioma
+-- | --
+Propósito | ¿La Herramienta está traducida al castellano?
+Método de aplicación | Comprobar si la herramienta se encuentra disponible en castellano.
+Medición fórmula | X = Verdadero o Falso.
+Interpretación | X = Verdadero, lo está -X = Falso, no lo requiere.
+Tipo escala | Verdadero o Falso
+Tipo medida | Nominal
+Fuente de medición | Documentación y de forma empírica.
+
+<!--EndFragment-->
 </body>
 </html>
 
