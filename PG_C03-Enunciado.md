@@ -8,7 +8,7 @@ La práctica consiste en realizar un experimento empírico, cuyo resultado será
 <li>Seleccionar un conjunto de proyectos del repositorio <a href="https://github.com/">GitHub</a>, <a href="https://sourceforge.net/">SourceForge</a>, o <a href="https://gitlab.com/explore">GitLab</a> , preferiblemente dentro del mismo área temática y desarrollados en el Java. Número mínimo cuatro. Utilizad algún criterio de selección de proyectos relacionado con datos medidas externas: número de instalaciones, estado de desarrollo estable o maduro, tipo de licencia…</li>
 <li>Cargar e instalar los códigos fuentes de las aplicaciones seleccionadas obteniendo los datos a través de los repositorios de control de versiones.
 <li>Crear un perfil de métricas con la herramienta de medición preferiblemente seleccionando alguna de las métricas disponibles en la Tabla 1.</li>
-Para cada proyecto seleccionado, realizar la medición de sus entidades de código (paquetes, clases y métodos) y exportar los datos en formato csv (comma separated value).</li>
+Para cada proyecto seleccionado, realizar la medición de sus entidades de código (paquetes, clases y métodos) y exportar los datos en formato <i>csv (comma separated value)</i>.</li>
 <li>Importar los datos en formato csv a una hoja de cálculo y obtener los intervalos recomendados a través de un análisis estadístico descriptivo de los valores de las métricas.</li>
 <ol type="a">
     <li>Calcular Q<sub>1</sub> (percentil 25 o cuartil primero) y Q<sub>3</sub> (percentil 75 o cuartil tercero) para cada métrica y para cada proyecto.</li>
