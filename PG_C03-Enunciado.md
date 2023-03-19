@@ -14,7 +14,7 @@ La práctica consiste en realizar un experimento empírico, cuyo resultado será
 (c) Obtener el intervalo recomendado calculando la media ponderada al valor NCLOC (ver Tabla 2)
 (d) Añadir una fila a la tabla con los valores recomendados por la herramienta de medición y comparar con los resultados obtenidos.
 <p align="center">
-![image](https://user-images.githubusercontent.com/38719093/226173772-a8acf23b-5009-4a3c-b84c-bd17ced136d2.png)
-![image](https://user-images.githubusercontent.com/38719093/226173784-908996f4-b06a-47e9-b3b5-6057b004006a.png)
+<img src="https://user-images.githubusercontent.com/38719093/226173772-a8acf23b-5009-4a3c-b84c-bd17ced136d2.png"/>
+<img src="https://user-images.githubusercontent.com/38719093/226173784-908996f4-b06a-47e9-b3b5-6057b004006a.png"/>
 </p>
 
