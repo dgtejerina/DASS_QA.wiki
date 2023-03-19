@@ -6,7 +6,7 @@
 > * [Evaluación de las herramientas](https://github.com/dgtejerina/DASS_QA/wiki/PG_C02_Evaluaci%C3%B3n_herramientas)
 > * [Conclusiones](https://github.com/dgtejerina/DASS_QA/wiki/PG_C02_Conclusiones)
 ### **PG_C03 Proceso de medición. Métricas de código orientadas a objetos y cálculo de intervalos de validación con valores umbrales**
-* [Objetivos y requisitos]
+* [Objetivos y requisitos](https://github.com/dgtejerina/DASS_QA/wiki/PG_C03-Objetivos-y-requisitos)
 * [Enunciado]
 * Resultados obtenidos por los estudiantes
 > * [Definición de componentes]
