@@ -1,2 +1,0 @@
-* [Objetivos y requisitos]
-* [Enunciado]
