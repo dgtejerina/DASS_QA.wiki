@@ -1,5 +1,6 @@
 En el proceso de medición (ver Ilustración 1), la actividad de identificar entidades del sistema con medidas anómalas requiere de intervalos de valores recomendables también llamados valores umbrales. A partir de ellos, se puede identificar las entidades anómalas comprobando si los valores de sus medidas están dentro de esos intervalos.
 <img src="https://user-images.githubusercontent.com/38719093/226173754-1e65663a-1009-4f27-b42f-991f39fffcc5.png" width="450" height="250" />
+
 La práctica consiste en realizar un experimento empírico, cuyo resultado será un intervalo de valores recomendables para cada una de las métricas propuestas en la Tabla 1. El proceso para realizar el experimento es el siguiente:
 1. Conocer una herramienta de medición de código y las métricas que calcula RefactorIt o SourceMeter
 2. Seleccionar un conjunto de proyectos del repositorio GitHub, SourceForge, o GitLab , preferiblemente dentro del mismo área temática y desarrollados en el Java. Número mínimo cuatro. Utilizad algún criterio de selección de proyectos relacionado con datos medidas externas: número de instalaciones, estado de desarrollo estable o maduro, tipo de licencia …
