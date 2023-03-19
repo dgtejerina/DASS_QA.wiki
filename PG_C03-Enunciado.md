@@ -7,9 +7,9 @@ La práctica consiste en realizar un experimento empírico, cuyo resultado será
 Para cada proyecto seleccionado, realizar la medición de sus entidades de código (paquetes, clases y métodos) y exportar los datos en formato csv (comma separated value).
 5. Importar los datos en formato csv a una hoja de cálculo y obtener los intervalos recomendados a través de un análisis estadístico descriptivo de los valores de las métricas.
 
-- Calcular Q1 (percentil 25 o cuartil primero) y Q3 (percentil 75 o cuartil tercero) para cada métrica y para cada proyecto.
-- Generar una tabla de análisis estadístico que relacione Q1 y Q3 de todos los proyectos.
-- Obtener el intervalo recomendado calculando la media ponderada al valor NCLOC (ver Tabla 2)
-- Añadir una fila a la tabla con los valores recomendados por la herramienta de medición y comparar con los resultados obtenidos.
+** Calcular Q1 (percentil 25 o cuartil primero) y Q3 (percentil 75 o cuartil tercero) para cada métrica y para cada proyecto.
+** Generar una tabla de análisis estadístico que relacione Q1 y Q3 de todos los proyectos.
+** Obtener el intervalo recomendado calculando la media ponderada al valor NCLOC (ver Tabla 2)
+** Añadir una fila a la tabla con los valores recomendados por la herramienta de medición y comparar con los resultados obtenidos.
 
 
