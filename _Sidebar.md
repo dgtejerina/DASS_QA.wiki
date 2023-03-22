@@ -15,5 +15,5 @@
 * [Objetivos y requisitos](https://github.com/dgtejerina/DASS_QA/wiki/PG04_Objetivos-y-requisitos)
 * [Enunciado](https://github.com/dgtejerina/DASS_QA/wiki/PG04_Enunciado)
 * Resultados obtenidos por los estudiantes
-> * [Descripción de componentes]
+> * [Descripción del proyecto seleccionado]
 > * [Entidades con defectos](https://github.com/dgtejerina/DASS_QA/wiki/PG04_Entidades-con-defecto)
