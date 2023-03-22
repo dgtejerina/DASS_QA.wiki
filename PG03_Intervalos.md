@@ -3,7 +3,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) se enseña el procedimiento de me
 ### Métricas de paquetes
 | Nombre apellidos | NA |NCL |NM |TLLOC |
 |------------------|----|----|---|------|
-|   Alumno 1       |    |    |   |      |
+|José Montoya Ramírez| 0-97   |0-26    | 1,25-328,25  |27,5-13595,5      |
 |                  |    |    |   |      |
 |                  |    |    |   |      |
 
