@@ -4,7 +4,10 @@ En la siguiente tabla se tiene que rellenar con los datos concretos de los resul
 
 | Nombre apellidos | Descripción del componente                           | NLOC totales |
 |------------------|------------------------------------------------------|--------------|
-|                  |                                                      |              |
+|José Montoya Ramírez| JUNIT. Marco de pruebas unitarias |93.729 |
+|José Montoya Ramírez| JSOUP. Biblioteca Java para trabajar con HTML y XML |26.761 |
+|José Montoya Ramírez| JFREECHART. Biblioteca Java para crear gráficos |132.539 |
+|José Montoya Ramírez| JAVALIN. Framework web ligero para Java y Kotlin  |1909 |
 |                  |                                                      |              |
 |                  |                                                      |              |
 |                  |                                                      |              |
