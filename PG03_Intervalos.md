@@ -12,7 +12,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) se enseña el procedimiento de me
 
 | Nombre apellidos |   WMC   |   RFC   |   CBO   |   LCOM5 |   DIT   |    NOC  |  TLLOC   |
 |------------------|---------|---------|---------|---------|---------|---------|----------|
-|   Alumno 1       |         |         |         |         |         |         |          |
+|José Montoya Ramírez|1-28 | 1-30        | 0-9        | 1-4        | 0-2        |0-10         |  7-155        |
 |   Alumno 2       |         |         |         |         |         |         |          |
 |   Alumno 2       |         |         |         |         |         |         |          |
 
