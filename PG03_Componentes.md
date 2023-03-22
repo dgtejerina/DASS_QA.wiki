@@ -8,8 +8,17 @@ En la siguiente tabla se tiene que rellenar con los datos concretos de los resul
 |José Montoya Ramírez| JSOUP. Biblioteca Java para trabajar con HTML y XML |26.761 |
 |José Montoya Ramírez| JFREECHART. Biblioteca Java para crear gráficos |132.539 |
 |José Montoya Ramírez| JAVALIN. Framework web ligero para Java y Kotlin  |1909 |
+|Javier Martín Castro y Rubén Maté Iturriaga|Juegos para Java|              |
 |                  |                                                      |              |
 |                  |                                                      |              |
 |                  |                                                      |              |
 |                  |                                                      |              |
-|                  |                                                      |              |
+
+
+Nombre apellidos | Descripción del componente | TLLOC totales
+-- | -- | --
+Javier Martín Castro | Tetris | 
+Javier Martín Castro | Sudoku | 
+Rubén Maté Iturriaga | Sopa de letras | 
+Rubén Maté Iturriaga | Tres en raya | 
+
