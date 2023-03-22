@@ -11,9 +11,9 @@
 * Resultados obtenidos por los estudiantes
 > * [Descripción de componentes](https://github.com/dgtejerina/DASS_QA/wiki/PG03_Componentes)
 > * [Intervalos de medidas Orientadas a Objetos](https://github.com/dgtejerina/DASS_QA/wiki/PG03_Intervalos)
-PG_C04 Evaluación de la facilidad de mantenimiento. Identificación de defectos de código.
-[Objetivos y requisitos](https://github.com/dgtejerina/DASS_QA/wiki/PG04_Objetivos-y-requisitos)
-[Enunciado](https://github.com/dgtejerina/DASS_QA/wiki/PG04_Enunciado)
-Resultados obtenidos por los estudiantes
-[Descripción de componentes]
-[Entidades con defectos](https://github.com/dgtejerina/DASS_QA/wiki/PG04_Entidades-con-defecto)
+### PG_C04 Evaluación de la facilidad de mantenimiento. Identificación de defectos de código.
+* [Objetivos y requisitos](https://github.com/dgtejerina/DASS_QA/wiki/PG04_Objetivos-y-requisitos)
+* [Enunciado](https://github.com/dgtejerina/DASS_QA/wiki/PG04_Enunciado)
+* Resultados obtenidos por los estudiantes
+> * [Descripción de componentes]
+> * [Entidades con defectos](https://github.com/dgtejerina/DASS_QA/wiki/PG04_Entidades-con-defecto)
