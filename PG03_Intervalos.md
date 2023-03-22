@@ -20,7 +20,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) se enseña el procedimiento de me
 
 | Nombre apellidos | NA  | NM  | NOS | TLLOC|
 |------------------|-----|-----|-----|------|
-|                  |     |     |     |      |
+|José Montoya Ramírez| 0-25    | 1-30    | 1-8018,5    | 6-155     |
 |                  |     |     |     |      |
 |                  |     |     |     |      |
 |                  |     |     |     |      |
@@ -30,6 +30,6 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) se enseña el procedimiento de me
 
 | Nombre apellidos | McCC | TLLOC      |
 |------------------|------|------------|
-|                  |      |            |
+|osé Montoya Ramírez| 0-2     | 0-11           |
 |                  |      |            |
 |                  |      |            |
