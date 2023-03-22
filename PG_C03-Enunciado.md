@@ -1,4 +1,5 @@
 En el proceso de medición (ver Ilustración 1), la actividad de identificar entidades del sistema con medidas anómalas requiere de intervalos de valores recomendables también llamados valores umbrales. A partir de ellos, se puede identificar las entidades anómalas comprobando si los valores de sus medidas están dentro de esos intervalos.
+La práctica consiste en realizar un experimento empírico, cuyo resultado será un intervalo de valores recomendables para cada una de las métricas de código calculadas por las herramientas recomendadas y que se exponen en clase de teoría.
 <p align="center">
 <img src="https://user-images.githubusercontent.com/38719093/226175688-23e11476-567d-4c89-8fa3-c1aa805d9633.png" width="450" height="250" />
 </p>
