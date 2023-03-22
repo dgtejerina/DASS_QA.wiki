@@ -9,10 +9,10 @@ En la siguiente tabla se tiene que rellenar con los datos concretos de los resul
 |José Montoya Ramírez| JFREECHART. Biblioteca Java para crear gráficos |132.539 |
 |José Montoya Ramírez| JAVALIN. Framework web ligero para Java y Kotlin  |1909 |
 |Javier Martín Castro y Rubén Maté Iturriaga|Juegos para Java|              |
-|Adrián Cordero Bernal y Jesús Garcia Armario|OneDev. Tablero Kanban|863|
-|Adrián Cordero Bernal y Jesús Garcia Armario|NextCloud. Tablero Kanban|496|
-|Adrián Cordero Bernal y Jesús Garcia Armario|BoardView. Tablero Kanban|44|
-|Adrián Cordero Bernal y Jesús Garcia Armario|DragbBoardView. Tablero Kanban|259|
+|Adrián Cordero Bernal y Jesús Garcia Armario|OneDev. Tablero Kanban|1.479.705|
+|Adrián Cordero Bernal y Jesús Garcia Armario|NextCloud. Tablero Kanban|218.805|
+|Adrián Cordero Bernal y Jesús Garcia Armario|BoardView. Tablero Kanban|55|
+|Adrián Cordero Bernal y Jesús Garcia Armario|DragbBoardView. Tablero Kanban|1737|
 
 
 Nombre apellidos | Descripción del componente | TLLOC totales
