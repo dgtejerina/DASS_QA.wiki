@@ -9,5 +9,5 @@
 * [Objetivos y requisitos](https://github.com/dgtejerina/DASS_QA/wiki/PG_C03-Objetivos-y-requisitos)
 * [Enunciado](https://github.com/dgtejerina/DASS_QA/wiki/PG_C03-Enunciado)
 * Resultados obtenidos por los estudiantes
-> * [Definición de componentes]
+> * [Definición de componentes](https://github.com/dgtejerina/DASS_QA/wiki/PG03_Componentes)
 > * [Intervalos de medidas Orientadas a Objetos](https://github.com/dgtejerina/DASS_QA/wiki/PG03_Intervalos)
