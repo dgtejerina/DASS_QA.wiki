@@ -4,7 +4,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) se enseña el procedimiento de me
 | Nombre apellidos | NA |NCL |NM |TLLOC |
 |------------------|----|----|---|------|
 |José Montoya Ramírez| 0-97   |0-26    | 1,25-328,25  |27,5-13595,5      |
-|Adrián Cordero Bernal y Jesús Garcia Armario|1,41-10,53|1,34-8,58|4,98-32,45|122,13-598,23|
+|Adrián Cordero Bernal y Jesús Garcia Armario|1,26-10,06|1,87-11,35|5,38-36,56|87,44-601,97|
 |                  |    |    |   |      |
 
 ### Métricas de clases
@@ -13,7 +13,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) se enseña el procedimiento de me
 | Nombre apellidos |   WMC   |   RFC   |   CBO   |   LCOM5 |   DIT   |    NOC  |  TLLOC   |
 |------------------|---------|---------|---------|---------|---------|---------|----------|
 |José Montoya Ramírez|1-28 | 1-30        | 0-9        | 1-4        | 0-2        |0-10         |  7-155        |
-|Adrián Cordero Bernal y Jesús Garcia Armario|1,30-6,53|2,12-7,87|0,82-4,32|1-1,82|0-0,82|0-0|10,10-41,95|
+|Adrián Cordero Bernal y Jesús Garcia Armario|1,13-5,77|2,13-8,25|1-5|1-2|0-1|0-0|9,64-38,72|
 |   Alumno 2       |         |         |         |         |         |         |          |
 
 **Lorenz y Kidd** Tamaño por clases
@@ -21,7 +21,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) se enseña el procedimiento de me
 | Nombre apellidos | NA  | NM  | NOS | TLLOC|
 |------------------|-----|-----|-----|------|
 |José Montoya Ramírez| 0-25    | 1-30    | 1-8018,5    | 6-155     |
-|Adrián Cordero Bernal y Jesús Garcia Armario|0-3,07|1,30-8,53|2,57-13,94|10,10-41,95|
+|Adrián Cordero Bernal y Jesús Garcia Armario|0-3,13|1,13-9,25|2,26-12,54|9,64-38,72|
 |                  |     |     |     |      |
 |                  |     |     |     |      |
 
@@ -31,5 +31,5 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) se enseña el procedimiento de me
 | Nombre apellidos | McCC | TLLOC      |
 |------------------|------|------------|
 |José Montoya Ramírez| 0-2     | 0-11           |
-|Adrián Cordero Bernal y Jesús Garcia Armario|1-1,52|2,92-7,48|
+|Adrián Cordero Bernal y Jesús Garcia Armario|1-1,87|3-8,61|
 |                  |      |            |
