@@ -10,4 +10,4 @@
 * [Enunciado](https://github.com/dgtejerina/DASS_QA/wiki/PG_C03-Enunciado)
 * Resultados obtenidos por los estudiantes
 > * [Definición de componentes]
-> * [Intervalos de medidas Orientadas a Objetos]
+> * [Intervalos de medidas Orientadas a Objetos](https://github.com/dgtejerina/DASS_QA/wiki/PG03_Intervalos)
