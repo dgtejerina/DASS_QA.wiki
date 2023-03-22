@@ -30,6 +30,6 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) se enseña el procedimiento de me
 
 | Nombre apellidos | McCC | TLLOC      |
 |------------------|------|------------|
-|osé Montoya Ramírez| 0-2     | 0-11           |
+|José Montoya Ramírez| 0-2     | 0-11           |
 |                  |      |            |
 |                  |      |            |
