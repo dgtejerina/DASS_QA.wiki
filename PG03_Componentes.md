@@ -19,6 +19,6 @@ Nombre apellidos | Descripción del componente | TLLOC totales
 -- | -- | --
 Javier Martín Castro | Tetris | 
 Javier Martín Castro | Sudoku | 
-Rubén Maté Iturriaga | Sopa de letras | 
-Rubén Maté Iturriaga | Tres en raya | 
+Rubén Maté Iturriaga | Sopa de letras | 2514
+Rubén Maté Iturriaga | Tres en raya | 768
 
