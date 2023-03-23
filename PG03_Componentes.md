@@ -16,5 +16,10 @@ En la siguiente tabla se tiene que rellenar con los datos concretos de los resul
 |Adrián Cordero Bernal y Jesús Garcia Armario|NextCloud. Tablero Kanban|218.805|
 |Adrián Cordero Bernal y Jesús Garcia Armario|BoardView. Tablero Kanban|55|
 |Adrián Cordero Bernal y Jesús Garcia Armario|DragbBoardView. Tablero Kanban|1737|
+|Luis Sáez López| GITHUB/jcksber. Blackjack |640|
+|Luis Sáez López| GITHUB/davinci. Blackjack |937|
+|Luis Sáez López| GITHUB/almasB. Blackjack |251|
+|Luis Sáez López| GITHUB/cmacdougald. Blackjack |277|
+|Luis Sáez López| GITHUB/joeraut. Blackjack |480|
 
 
