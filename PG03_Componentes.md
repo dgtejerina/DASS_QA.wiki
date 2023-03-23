@@ -8,7 +8,10 @@ En la siguiente tabla se tiene que rellenar con los datos concretos de los resul
 |José Montoya Ramírez| JSOUP. Biblioteca Java para trabajar con HTML y XML |26.761 |
 |José Montoya Ramírez| JFREECHART. Biblioteca Java para crear gráficos |132.539 |
 |José Montoya Ramírez| JAVALIN. Framework web ligero para Java y Kotlin  |1909 |
-|Javier Martín Castro y Rubén Maté Iturriaga|Juegos para Java|              |
+|Javier Martín Castro y Rubén Maté Iturriaga|Tetris|              |
+|Javier Martín Castro y Rubén Maté Iturriaga|Sudoku|              |
+|Javier Martín Castro y Rubén Maté Iturriaga|SopaDeLetras|              |
+|Javier Martín Castro y Rubén Maté Iturriaga|TresEnRaya|              |
 |Adrián Cordero Bernal y Jesús Garcia Armario|OneDev. Tablero Kanban|1.479.705|
 |Adrián Cordero Bernal y Jesús Garcia Armario|NextCloud. Tablero Kanban|218.805|
 |Adrián Cordero Bernal y Jesús Garcia Armario|BoardView. Tablero Kanban|55|
