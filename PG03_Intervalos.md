@@ -22,7 +22,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) se enseña el procedimiento de me
 |------------------|-----|-----|-----|------|
 |José Montoya Ramírez| 0-25    | 1-30    | 1-8018,5    | 6-155     |
 |Adrián Cordero Bernal y Jesús Garcia Armario|0-3,13|1,13-9,25|2,26-12,54|9,64-38,72|
-|Javier Martín Castro y Rubén Maté Iturriaga|     |     |     |      |
+|Javier Martín Castro y Rubén Maté Iturriaga|1,25-6|1,56-4,87|7,8-34,2|      |
 |                  |     |     |     |      |
 
 
