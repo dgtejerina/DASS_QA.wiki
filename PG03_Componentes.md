@@ -17,8 +17,8 @@ En la siguiente tabla se tiene que rellenar con los datos concretos de los resul
 
 Nombre apellidos | Descripción del componente | TLLOC totales
 -- | -- | --
-Javier Martín Castro | Tetris | 
-Javier Martín Castro | Sudoku | 
+Javier Martín Castro | Tetris | 154
+Javier Martín Castro | Sudoku | 512
 Rubén Maté Iturriaga | Sopa de letras | 2514
 Rubén Maté Iturriaga | Tres en raya | 768
 
