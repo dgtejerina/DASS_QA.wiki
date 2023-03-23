@@ -5,7 +5,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) se enseña el procedimiento de me
 |------------------|----|----|---|------|
 |José Montoya Ramírez| 0-97   |0-26    | 1,25-328,25  |27,5-13595,5      |
 |Adrián Cordero Bernal y Jesús Garcia Armario|1,26-10,06|1,87-11,35|5,38-36,56|87,44-601,97|
-|                  |    |    |   |      |
+|Javier Martín Castro y Rubén Maté Iturriaga|    |    |   |      |
 
 ### Métricas de clases
 **Chidamber y Kemerer**
@@ -22,7 +22,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) se enseña el procedimiento de me
 |------------------|-----|-----|-----|------|
 |José Montoya Ramírez| 0-25    | 1-30    | 1-8018,5    | 6-155     |
 |Adrián Cordero Bernal y Jesús Garcia Armario|0-3,13|1,13-9,25|2,26-12,54|9,64-38,72|
-|                  |     |     |     |      |
+|Javier Martín Castro y Rubén Maté Iturriaga|     |     |     |      |
 |                  |     |     |     |      |
 
 
@@ -32,4 +32,4 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) se enseña el procedimiento de me
 |------------------|------|------------|
 |José Montoya Ramírez| 0-2     | 0-11           |
 |Adrián Cordero Bernal y Jesús Garcia Armario|1-1,87|3-8,61|
-|                  |      |            |
+|Javier Martín Castro y Rubén Maté Iturriaga|      |            |
