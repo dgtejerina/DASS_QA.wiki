@@ -21,5 +21,9 @@ En la siguiente tabla se tiene que rellenar con los datos concretos de los resul
 |Luis Sáez López| GITHUB/almasB. Blackjack |251|
 |Luis Sáez López| GITHUB/cmacdougald. Blackjack |277|
 |Luis Sáez López| GITHUB/joeraut. Blackjack |480|
+|Alberto Díaz Álvarez|javaForTestersCode|4923|
+|Alberto Díaz Álvarez|Java-TestNG-Selenium|152|
+|Alberto Díaz Álvarez|testing-java-junit5|806|
+|Alberto Díaz Álvarez|testing-junit5-mockito|1254|
 
 
