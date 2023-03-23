@@ -8,20 +8,13 @@ En la siguiente tabla se tiene que rellenar con los datos concretos de los resul
 |José Montoya Ramírez| JSOUP. Biblioteca Java para trabajar con HTML y XML |26.761 |
 |José Montoya Ramírez| JFREECHART. Biblioteca Java para crear gráficos |132.539 |
 |José Montoya Ramírez| JAVALIN. Framework web ligero para Java y Kotlin  |1909 |
-|Javier Martín Castro y Rubén Maté Iturriaga|Tetris|              |
-|Javier Martín Castro y Rubén Maté Iturriaga|Sudoku|              |
-|Javier Martín Castro y Rubén Maté Iturriaga|SopaDeLetras|              |
-|Javier Martín Castro y Rubén Maté Iturriaga|TresEnRaya|              |
+|Javier Martín Castro y Rubén Maté Iturriaga|Tetris|154|
+|Javier Martín Castro y Rubén Maté Iturriaga|Sudoku|512|
+|Javier Martín Castro y Rubén Maté Iturriaga|SopaDeLetras|2514|
+|Javier Martín Castro y Rubén Maté Iturriaga|TresEnRaya|768|
 |Adrián Cordero Bernal y Jesús Garcia Armario|OneDev. Tablero Kanban|1.479.705|
 |Adrián Cordero Bernal y Jesús Garcia Armario|NextCloud. Tablero Kanban|218.805|
 |Adrián Cordero Bernal y Jesús Garcia Armario|BoardView. Tablero Kanban|55|
 |Adrián Cordero Bernal y Jesús Garcia Armario|DragbBoardView. Tablero Kanban|1737|
 
-
-Nombre apellidos | Descripción del componente | TLLOC totales
--- | -- | --
-Javier Martín Castro | Tetris | 154
-Javier Martín Castro | Sudoku | 512
-Rubén Maté Iturriaga | Sopa de letras | 2514
-Rubén Maté Iturriaga | Tres en raya | 768
 
