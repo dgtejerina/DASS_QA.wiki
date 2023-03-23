@@ -14,7 +14,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) se enseña el procedimiento de me
 |------------------|---------|---------|---------|---------|---------|---------|----------|
 |José Montoya Ramírez|1-28 | 1-30        | 0-9        | 1-4        | 0-2        |0-10         |  7-155        |
 |Adrián Cordero Bernal y Jesús Garcia Armario|1,13-5,77|2,13-8,25|1-5|1-2|0-1|0-0|9,64-38,72|
-|Javier Martín Castro y Rubén Maté Iturriaga|1,125-7|2,12-7,37|1-1,5|1-1|0-0|0-0|          |
+|Javier Martín Castro y Rubén Maté Iturriaga|3,56-11,5|3,56-10,93|1-1,5|1-1,25|0-0|0-0|18-62,4|
 
 **Lorenz y Kidd** Tamaño por clases
 
