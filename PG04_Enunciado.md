@@ -11,7 +11,7 @@ Como técnicas de detección se utilizarán:
 
 El proceso para realizar la simulación es el siguiente:
 1. Seleccionar un proyecto de un repositorio:
-* **De un área temática consensuada por todos los alumnos de prácticas en clase.** Será una actividad conjunta ya que todos los grupos de prácticas tienen que trabajar sobre el mismo proyecto.
+* **De un área temática consensuada por todos los alumnos de prácticas en clase.** Será una actividad conjunta ya que todos los alumnos de prácticas tienen que trabajar sobre el mismo proyecto.
 * El proyecto tiene que estar desarrollado en Java. 
 * Se debe seguir algún criterio de selección de proyectos relacionado con datos medidas externas: número de instalaciones, estado de desarrollo estable o maduro, tipo de licencia … 
 2. Cargar e instalar los códigos fuentes del proyecto seleccionado obteniendo los datos a través de los repositorios de control de versiones.
