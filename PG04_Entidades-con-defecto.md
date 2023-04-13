@@ -1,6 +1,6 @@
 En este apartado se presentan un conjunto de entidades de código con defectos identificadas.
 
-Para la identificación de defectos se utilizan herramientas específicas (InCode y PMD), herramientas de medición y valores umbrales (SourceMeter) e inspecciones de código manual.
+Para la identificación de defectos se utilizan herramientas específicas (SourceMeter y PMD), herramientas de medición y valores umbrales (SourceMeter) e inspecciones de código manual.
 
 Por cada instancia del defecto identificada se debe crear una fila con la siguiente información:
 * C1: Nombre del defecto.
