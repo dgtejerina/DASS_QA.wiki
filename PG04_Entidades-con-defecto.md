@@ -28,7 +28,9 @@ Por cada instancia del defecto identificada se debe crear una fila con la siguie
 José Jesús Montoya Ramírez
 |     C1     |     C2    |     C3      |    C4    |          C5             |         C6              |
 |------------|-----------|-------------|----------|-------------------------|-------------------------|
-|   Long Method          |     Método      |    NewPanel         |   https://github.com/FreeCol/freecol/blob/6de6f43a9b63efd295362d4234be47bd8dbbadb5/src/net/sf/freecol/client/gui/panel/NewPanel.java#L175        |    NLOC                     |     PMD                    |
+|   Long Method          |     Método      |    NewPanel         |   
+ 
+ <a href="https://github.com/FreeCol/freecol/blob/6de6f43a9b63efd295362d4234be47bd8dbbadb5/src/net/sf/freecol/client/gui/panel/NewPanel.java#L175">NewPanel</a>        |    NLOC                     |     PMD                    |
 
 **Defectos dentro de clases- Complejidad innecesaria**
 
