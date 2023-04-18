@@ -54,9 +54,11 @@ José Jesús Montoya Ramírez
 
 **Defectos entre clases - Datos**
 
+José Jesús Montoya Ramírez
+
 |     C1     |     C2    |     C3      |    C4    |          C5             |         C6              |
 |------------|-----------|-------------|----------|-------------------------|-------------------------|
-|            |           |             |          |                         |                         |
+|   Data Class |   Clase | UnitWrapper | <a href='https://github.com/FreeCol/freecol/blob/6de6f43a9b63efd295362d4234be47bd8dbbadb5/src/net/sf/freecol/client/gui/dialog/EndTurnDialog.java#L73'>UnitWrapper</a> |   WMC |                         |
 
 
 **Defectos entre clases – Herencia**
