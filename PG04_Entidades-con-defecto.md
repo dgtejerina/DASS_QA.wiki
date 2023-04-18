@@ -69,6 +69,7 @@ José Jesús Montoya Ramírez
 |            |           |             |          |                         |                         |
 
 **Defectos entre clases – Responsabilidad**
+
 José Jesús Montoya Ramírez
 |     C1     |     C2    |     C3      |    C4    |          C5             |         C6              |
 |------------|-----------|-------------|----------|-------------------------|-------------------------|
