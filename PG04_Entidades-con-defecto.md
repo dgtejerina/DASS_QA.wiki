@@ -30,7 +30,7 @@ José Jesús Montoya Ramírez
 |------------|-----------|-------------|----------|-------------------------|-------------------------|
 |   Long Method          |     Método      |    NewPanel         |   
  
- <a href="https://github.com/FreeCol/freecol/blob/6de6f43a9b63efd295362d4234be47bd8dbbadb5/src/net/sf/freecol/client/gui/panel/NewPanel.java#L175">NewPanel</a>        |    NLOC                     |     PMD                    |
+ <a href='https://github.com/FreeCol/freecol/blob/6de6f43a9b63efd295362d4234be47bd8dbbadb5/src/net/sf/freecol/client/gui/panel/NewPanel.java#L175'>NewPanel</a>        |    NLOC                     |     PMD                    |
 
 **Defectos dentro de clases- Complejidad innecesaria**
 
