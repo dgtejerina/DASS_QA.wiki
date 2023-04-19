@@ -65,6 +65,12 @@ José Jesús Montoya Ramírez
 |------------|-----------|-------------|----------|-------------------------|-------------------------|
 |   Data Class |   Clase | UnitWrapper | <a href='https://github.com/FreeCol/freecol/blob/6de6f43a9b63efd295362d4234be47bd8dbbadb5/src/net/sf/freecol/client/gui/dialog/EndTurnDialog.java#L73'>UnitWrapper</a> |   WMC |                         |
 
+Adrián Cordero Bernal
+
+|     C1     |     C2    |     C3      |    C4    |          C5             |         C6              |
+|------------|-----------|-------------|----------|-------------------------|-------------------------|
+|   Data Class |   Clase | LoadingSavegameInfo | <a href='https://github.com/FreeCol/freecol/blob/sf-auto-merge/src/net/sf/freecol/client/gui/LoadingSavegameInfo.java#L27'>LoadingSavegameInfo</a> |   WOC=0.000%, NOPA=0, NOAM=5, WMC=6  |                        PMD|
+
 
 **Defectos entre clases – Herencia**
 
