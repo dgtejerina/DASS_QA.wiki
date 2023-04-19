@@ -30,6 +30,11 @@ José Jesús Montoya Ramírez
 |------------|-----------|-------------|----------|-------------------------|-------------------------|
 |   Long Method          |     Método      |    NewPanel         |<a href='https://github.com/FreeCol/freecol/blob/6de6f43a9b63efd295362d4234be47bd8dbbadb5/src/net/sf/freecol/client/gui/panel/NewPanel.java#L175'>NewPanel</a>        |    NLOC                     |     PMD                    |
 
+Adrián Cordero Bernal
+|     C1     |     C2    |     C3      |    C4    |          C5             |         C6              |
+|------------|-----------|-------------|----------|-------------------------|-------------------------|
+|  Long Method  |  Método    |  ClientOptions | <a href='https://github.com/FreeCol/freecol/blob/sf-auto-merge/src/net/sf/freecol/client/ClientOptions.java#L758 '>ClientOptions</a>         |   NLOC  |     PMD   |
+
 **Defectos dentro de clases- Complejidad innecesaria**
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |         C6              |
@@ -77,6 +82,12 @@ José Jesús Montoya Ramírez
 |------------|-----------|-------------|----------|-------------------------|-------------------------|
 |  GodClass  | Método    |  InGameControllerTest    | <a href='https://github.com/FreeCol/freecol/blob/3291a5fb23f400cc19238a4cc0a63065ea30d232/test/src/net/sf/freecol/server/control/InGameControllerTest.java#L74 '>InGameControllerTest</a>         |   WMC=48, ATFD=475, TCC=25.000%  |     PMD   |
 |            |           |             |          |                         |                         |
+
+Adrián Cordero Bernal
+|     C1     |     C2    |     C3      |    C4    |          C5             |         C6              |
+|------------|-----------|-------------|----------|-------------------------|-------------------------|
+|  GodClass  | Método    |  InGameController    | <a href='https://github.com/FreeCol/freecol/blob/sf-auto-merge/src/net/sf/freecol/server/control/InGameController.java#L150 '>InGameController</a>         |   WMC=63, ATFD=45, TCC=25.641%  |     PMD   |
+
 
 **Defectos entre clases- Adecuación al cambio**
 
