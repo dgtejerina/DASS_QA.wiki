@@ -52,10 +52,10 @@ Adrián Cordero Bernal
 
 **Defectos dentro de clases -  Lógica condicional**
 
+Adrián Cordero Bernal
 |     C1     |     C2    |     C3      |    C4    |          C5             |         C6              |
 |------------|-----------|-------------|----------|-------------------------|-------------------------|
-|            |           |             |          |                         |                         |
-|            |           |             |          |                         |                         |
+|  Switch Statements  |  Clase |  NativeAIPlayer| <a href='https://github.com/FreeCol/freecol/blob/sf-auto-merge/src/net/sf/freecol/server/ai/NativeAIPlayer.java#L860 '>NativeAIPlayer</a>         |   NLOC VG  |     PMD   |
 
 **Defectos entre clases - Datos**
 
