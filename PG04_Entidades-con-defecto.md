@@ -38,7 +38,7 @@ Adrián Cordero Bernal
 Javier Martín Castro
 |     C1     |     C2    |     C3      |    C4    |          C5             |         C6              |
 |------------|-----------|-------------|----------|-------------------------|-------------------------|
-|  Long Method  |  Método    |  ClientOptions |          |   NLOC  |     PMD   |
+|  Long Method  |  Método    |  BuildingProductionCalculator |   <a href='https://github.com/FreeCol/freecol/blob/d20dedb5920c22788ae94f792929adce14bdaefe/src/net/sf/freecol/common/model/production/BuildingProductionCalculator.java'>BuildingProductionCalculator</a>      |   NLOC  |     PMD   |
 
 **Defectos dentro de clases- Complejidad innecesaria**
 
@@ -109,8 +109,7 @@ Adrián Cordero Bernal
 Javier Martín Castro
 |     C1     |     C2    |     C3      |    C4    |          C5             |         C6              |
 |------------|-----------|-------------|----------|-------------------------|-------------------------|
-|  GodClass  |    Clase  |  Canvas     |   <a href='https://github.com/FreeCol/freecol/blob/d20be439b8af2c4e11e77cfab1da4c381cb006a2/src/net/sf/freecol/client/gui/Canvas.java'>151 - 154</a>   |   WMC=63, ATFD=45, TCC=25.641%  |     PMD   |
-|  GodClass  |    Clase  |  Canvas     |   [111 - 115|https://github.com/FreeCol/freecol/blob/d20be439b8af2c4e11e77cfab1da4c381cb006a2/src/net/sf/freecol/client/gui/Canvas.java]     |   WMC=63, ATFD=45, TCC=25.641%  |     PMD   |
+|  GodClass  |    Clase  |  Canvas     |   <a href='https://github.com/FreeCol/freecol/blob/d20be439b8af2c4e11e77cfab1da4c381cb006a2/src/net/sf/freecol/client/gui/Canvas.java'>151 - 154</a>     |   WMC=211, ATFD=226, TCC=10.276%  |     PMD y SourceMeter   |
 
 **Defectos entre clases- Adecuación al cambio**
 
