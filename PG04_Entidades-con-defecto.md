@@ -109,7 +109,7 @@ Adrián Cordero Bernal
 Javier Martín Castro
 |     C1     |     C2    |     C3      |    C4    |          C5             |         C6              |
 |------------|-----------|-------------|----------|-------------------------|-------------------------|
-|  GodClass  |    Clase  |  Canvas     |   [151 - 154|https://github.com/FreeCol/freecol/blob/d20be439b8af2c4e11e77cfab1da4c381cb006a2/src/net/sf/freecol/client/gui/Canvas.java]   |   WMC=63, ATFD=45, TCC=25.641%  |     PMD   |
+|  GodClass  |    Clase  |  Canvas     |   <a href='https://github.com/FreeCol/freecol/blob/d20be439b8af2c4e11e77cfab1da4c381cb006a2/src/net/sf/freecol/client/gui/Canvas.java'>151 - 154</a>   |   WMC=63, ATFD=45, TCC=25.641%  |     PMD   |
 |  GodClass  |    Clase  |  Canvas     |   [111 - 115|https://github.com/FreeCol/freecol/blob/d20be439b8af2c4e11e77cfab1da4c381cb006a2/src/net/sf/freecol/client/gui/Canvas.java]     |   WMC=63, ATFD=45, TCC=25.641%  |     PMD   |
 
 **Defectos entre clases- Adecuación al cambio**
