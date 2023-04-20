@@ -24,6 +24,7 @@ Por cada instancia del defecto identificada se debe crear una fila con la siguie
 
 
 **Defectos dentro de clases- Medibles**
+
 Jesús García Armario
 |     C1     |     C2    |     C3      |    C4    |          C5             |         C6              |
 |------------|-----------|-------------|----------|-------------------------|-------------------------|
@@ -59,6 +60,7 @@ Luis Sáez López
 |            |           |             |          |                         |                         |
 
 **Defectos dentro de clases -  Duplicación**
+
 Jesús García Armario
 |     C1     |     C2    |     C3      |    C4    |          C5             |         C6              |
 |------------|-----------|-------------|----------|-------------------------|-------------------------|
@@ -78,6 +80,7 @@ Luis Sáez López
 | Switch Statement | Método | Unit | [Unit](https://github.com/FreeCol/freecol/blob/sf-auto-merge/src/net/sf/freecol/common/model/Unit.java#L426) |    | PMD |
 
 **Defectos entre clases - Datos**
+
 Jesús García Armario
 |     C1     |     C2    |     C3      |    C4    |          C5             |         C6              |
 |------------|-----------|-------------|----------|-------------------------|-------------------------|
@@ -117,6 +120,7 @@ Luis Sáez López
 |            |           |             |          |                         |                         |
 
 **Defectos entre clases – Responsabilidad**
+
 Jesús García Armario
 |     C1     |     C2    |     C3      |    C4    |          C5             |         C6              |
 |------------|-----------|-------------|----------|-------------------------|-------------------------|
