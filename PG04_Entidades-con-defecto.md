@@ -80,7 +80,7 @@ Javier Martín Castro
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |         C6              |
 |------------|-----------|-------------|----------|-------------------------|-------------------------|
-|   Data Class |   Clase | LoadingSavegameInfo |  |   WOC=0.000%, NOPA=0, NOAM=5, WMC=6  |                        PMD|
+|   Data Class |   Clase | MonarchSession |   <a href='https://github.com/FreeCol/freecol/blob/6de6f43a9b63efd295362d4234be47bd8dbbadb5/src/net/sf/freecol/server/model/MonarchSession.java'>MonarchSession</a> |   WOC=28.571%, NOPA=0, NOAM=5, WMC=19  | PMD |
 
 
 **Defectos entre clases – Herencia**
