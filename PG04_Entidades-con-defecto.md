@@ -35,6 +35,11 @@ Adrián Cordero Bernal
 |------------|-----------|-------------|----------|-------------------------|-------------------------|
 |  Long Method  |  Método    |  ClientOptions | <a href='https://github.com/FreeCol/freecol/blob/sf-auto-merge/src/net/sf/freecol/client/ClientOptions.java#L758 '>ClientOptions</a>         |   NLOC  |     PMD   |
 
+Javier Martín Castro
+|     C1     |     C2    |     C3      |    C4    |          C5             |         C6              |
+|------------|-----------|-------------|----------|-------------------------|-------------------------|
+|  Long Method  |  Método    |  ClientOptions |          |   NLOC  |     PMD   |
+
 **Defectos dentro de clases- Complejidad innecesaria**
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |         C6              |
@@ -71,6 +76,12 @@ Adrián Cordero Bernal
 |------------|-----------|-------------|----------|-------------------------|-------------------------|
 |   Data Class |   Clase | LoadingSavegameInfo | <a href='https://github.com/FreeCol/freecol/blob/sf-auto-merge/src/net/sf/freecol/client/gui/LoadingSavegameInfo.java#L27'>LoadingSavegameInfo</a> |   WOC=0.000%, NOPA=0, NOAM=5, WMC=6  |                        PMD|
 
+Javier Martín Castro
+
+|     C1     |     C2    |     C3      |    C4    |          C5             |         C6              |
+|------------|-----------|-------------|----------|-------------------------|-------------------------|
+|   Data Class |   Clase | LoadingSavegameInfo |  |   WOC=0.000%, NOPA=0, NOAM=5, WMC=6  |                        PMD|
+
 
 **Defectos entre clases – Herencia**
 
@@ -94,6 +105,12 @@ Adrián Cordero Bernal
 |------------|-----------|-------------|----------|-------------------------|-------------------------|
 |  GodClass  | Método    |  InGameController    | <a href='https://github.com/FreeCol/freecol/blob/sf-auto-merge/src/net/sf/freecol/server/control/InGameController.java#L150 '>InGameController</a>         |   WMC=63, ATFD=45, TCC=25.641%  |     PMD   |
 
+
+Javier Martín Castro
+|     C1     |     C2    |     C3      |    C4    |          C5             |         C6              |
+|------------|-----------|-------------|----------|-------------------------|-------------------------|
+|  GodClass  |    Clase  |  Canvas     |   [151 - 154|https://github.com/FreeCol/freecol/blob/d20be439b8af2c4e11e77cfab1da4c381cb006a2/src/net/sf/freecol/client/gui/Canvas.java]   |   WMC=63, ATFD=45, TCC=25.641%  |     PMD   |
+|  GodClass  |    Clase  |  Canvas     |   [111 - 115|https://github.com/FreeCol/freecol/blob/d20be439b8af2c4e11e77cfab1da4c381cb006a2/src/net/sf/freecol/client/gui/Canvas.java]     |   WMC=63, ATFD=45, TCC=25.641%  |     PMD   |
 
 **Defectos entre clases- Adecuación al cambio**
 
