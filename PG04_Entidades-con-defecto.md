@@ -125,9 +125,8 @@ Jesús García Armario
 |     C1     |     C2    |     C3      |    C4    |          C5             |         C6              |
 |------------|-----------|-------------|----------|-------------------------|-------------------------|
 |  GodClass  | Clase|  InGameControllerTest    | <a href='https://github.com/FreeCol/freecol/blob/3291a5fb23f400cc19238a4cc0a63065ea30d232/test/src/net/sf/freecol/server/control/InGameControllerTest.java#L74 '>InGameControllerTest</a>         |   WMC=48, ATFD=475, TCC=25.000%  |     PMD, SourceMeter   |
-|     C1     |     C2    |     C3      |    C4    |          C5             |         C6              |
-|------------|-----------|-------------|----------|-------------------------|-------------------------|
 |  Message Chains| Clase|  MergeTableModel | <a href='https://github.com/FreeCol/freecol/blob/sf-auto-merge/test/src/net/sf/freecol/common/i18n/MergeTableModel.java#L41 '>MergeTableModel</a>         |     |     PMD   |
+
 José Jesús Montoya Ramírez
 |     C1     |     C2    |     C3      |    C4    |          C5             |         C6              |
 |------------|-----------|-------------|----------|-------------------------|-------------------------|
