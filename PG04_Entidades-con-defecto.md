@@ -40,6 +40,13 @@ Javier Martín Castro
 |------------|-----------|-------------|----------|-------------------------|-------------------------|
 |  Long Method  |  Método    |  BuildingProductionCalculator |   <a href='https://github.com/FreeCol/freecol/blob/d20dedb5920c22788ae94f792929adce14bdaefe/src/net/sf/freecol/common/model/production/BuildingProductionCalculator.java'>BuildingProductionCalculator</a>      |   NLOC  |     PMD   |
 
+Luis Sáez López
+| c1                  | c2    | c3   | c4                                                                                                           | c5                                                        | c6                |
+| ------------------- | ----- | ---- | ------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------- | ----------------- |
+| Long parameter list | Clase | Unit | [Unit](https://github.com/FreeCol/freecol/blob/sf-auto-merge/src/net/sf/freecol/common/model/Unit.java#L71)  | NLA - 70                                                  | PMD Y SourceMeter |
+| Large class         | Clase | Unit | [Unit](https://github.com/FreeCol/freecol/blob/sf-auto-merge/src/net/sf/freecol/common/model/Unit.java#L71)  | NLOC/LOC – 4702 LCOM/LCOM5 – 10 NOA/NA – 11  NOM/NM - 458 | PMD Y SM          |
+| Comments            | Clase | Unit | [Unit](https://github.com/FreeCol/freecol/blob/sf-auto-merge/src/net/sf/freecol/common/model/Unit.java#L405) | CLOC - 1955                                               | SM                |
+
 **Defectos dentro de clases- Complejidad innecesaria**
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |         C6              |
