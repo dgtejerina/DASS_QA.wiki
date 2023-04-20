@@ -69,6 +69,15 @@ Adrián Cordero Bernal
 |------------|-----------|-------------|----------|-------------------------|-------------------------|
 |  Switch Statements  |  Clase |  NativeAIPlayer| <a href='https://github.com/FreeCol/freecol/blob/sf-auto-merge/src/net/sf/freecol/server/ai/NativeAIPlayer.java#L860 '>NativeAIPlayer</a>         |   NLOC VG  |     PMD y SourceMeter  |
 
+Luis Sáez López
+ Outer pipes Cell padding
+
+| c1               | c2     | c3   | c4                                                                                                           | c5 | c6  |
+| ---------------- | ------ | ---- | ------------------------------------------------------------------------------------------------------------ | -- | --- |
+| Switch Statement | Método | Unit | [Unit](https://github.com/FreeCol/freecol/blob/sf-auto-merge/src/net/sf/freecol/common/model/Unit.java#L426) |    | PMD |
+
+Buy Me a Coffee at ko-fi.com
+
 **Defectos entre clases - Datos**
 
 José Jesús Montoya Ramírez
