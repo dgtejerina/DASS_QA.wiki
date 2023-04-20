@@ -24,6 +24,10 @@ Por cada instancia del defecto identificada se debe crear una fila con la siguie
 
 
 **Defectos dentro de clases- Medibles**
+Jesús García Armario
+|     C1     |     C2    |     C3      |    C4    |          C5             |         C6              |
+|------------|-----------|-------------|----------|-------------------------|-------------------------|
+|  Long Method  |  Método    |  MessagesTest| <a href='https://github.com/FreeCol/freecol/blob/sf-auto-merge/test/src/net/sf/freecol/common/i18n/MergeTableModel.java#L41 '>MergeTableModel</a>         |   |     PMD   |
 
 José Jesús Montoya Ramírez
 |     C1     |     C2    |     C3      |    C4    |          C5             |         C6              |
@@ -55,11 +59,10 @@ Luis Sáez López
 |            |           |             |          |                         |                         |
 
 **Defectos dentro de clases -  Duplicación**
-
+Jesús García Armario
 |     C1     |     C2    |     C3      |    C4    |          C5             |         C6              |
 |------------|-----------|-------------|----------|-------------------------|-------------------------|
-|            |           |             |          |                         |                         |
-|            |           |             |          |                         |                         |
+|  Duplicated Code  |  Método    |  GoodsType / UnitsType| <a href='https://github.com/FreeCol/freecol/blob/sf-auto-merge/src/net/sf/freecol/common/model/GoodsType.java#L558 '>copyIn</a>     <a href='https://github.com/FreeCol/freecol/blob/sf-auto-merge/src/net/sf/freecol/common/model/UnitType.java#L707 '>copyIn</a>      | LC,VG  |     PMD, CodeClimate, SourceMeter  |
 
 
 **Defectos dentro de clases -  Lógica condicional**
@@ -75,6 +78,10 @@ Luis Sáez López
 | Switch Statement | Método | Unit | [Unit](https://github.com/FreeCol/freecol/blob/sf-auto-merge/src/net/sf/freecol/common/model/Unit.java#L426) |    | PMD |
 
 **Defectos entre clases - Datos**
+Jesús García Armario
+|     C1     |     C2    |     C3      |    C4    |          C5             |         C6              |
+|------------|-----------|-------------|----------|-------------------------|-------------------------|
+|   Data Class |   Clase | MarketData| <a href='https://github.com/FreeCol/freecol/blob/sf-auto-merge/src/net/sf/freecol/common/model/MarketData.java#L34'>MarketData</a> | LC, VG | CodeClimate, PMD, SourceMeter|   
 
 José Jesús Montoya Ramírez
 
@@ -110,7 +117,13 @@ Luis Sáez López
 |            |           |             |          |                         |                         |
 
 **Defectos entre clases – Responsabilidad**
-
+Jesús García Armario
+|     C1     |     C2    |     C3      |    C4    |          C5             |         C6              |
+|------------|-----------|-------------|----------|-------------------------|-------------------------|
+|  GodClass  | Clase|  InGameControllerTest    | <a href='https://github.com/FreeCol/freecol/blob/3291a5fb23f400cc19238a4cc0a63065ea30d232/test/src/net/sf/freecol/server/control/InGameControllerTest.java#L74 '>InGameControllerTest</a>         |   WMC=48, ATFD=475, TCC=25.000%  |     PMD, SourceMeter   |
+|     C1     |     C2    |     C3      |    C4    |          C5             |         C6              |
+|------------|-----------|-------------|----------|-------------------------|-------------------------|
+|  Message Chains| Clase|  MergeTableModel | <a href='https://github.com/FreeCol/freecol/blob/sf-auto-merge/test/src/net/sf/freecol/common/i18n/MergeTableModel.java#L41 '>MergeTableModel</a>         |     |     PMD   |
 José Jesús Montoya Ramírez
 |     C1     |     C2    |     C3      |    C4    |          C5             |         C6              |
 |------------|-----------|-------------|----------|-------------------------|-------------------------|
