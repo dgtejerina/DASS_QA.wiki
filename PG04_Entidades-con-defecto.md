@@ -76,8 +76,6 @@ Luis Sáez López
 | ---------------- | ------ | ---- | ------------------------------------------------------------------------------------------------------------ | -- | --- |
 | Switch Statement | Método | Unit | [Unit](https://github.com/FreeCol/freecol/blob/sf-auto-merge/src/net/sf/freecol/common/model/Unit.java#L426) |    | PMD |
 
-Buy Me a Coffee at ko-fi.com
-
 **Defectos entre clases - Datos**
 
 José Jesús Montoya Ramírez
@@ -97,6 +95,11 @@ Javier Martín Castro
 |     C1     |     C2    |     C3      |    C4    |          C5             |         C6              |
 |------------|-----------|-------------|----------|-------------------------|-------------------------|
 |   Data Class |   Clase | MonarchSession |   <a href='https://github.com/FreeCol/freecol/blob/6de6f43a9b63efd295362d4234be47bd8dbbadb5/src/net/sf/freecol/server/model/MonarchSession.java'>MonarchSession</a> |   WOC=28.571%, NOPA=0, NOAM=5, WMC=19  | PMD |
+
+Luis Sáez López
+| c1         | c2    | c3        | c4                                                                                                                                       | c5                                       | c6       |
+| ---------- | ----- | --------- | ---------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------- | -------- |
+| Data Class | Clase | MapViewer | [TileClippingBounds](https://github.com/FreeCol/freecol/blob/sf-auto-merge/src/net/sf/freecol/client/gui/mapviewer/MapViewer.java#L1391) | NG – 14 NS - 0 NA - 10 WMC - 172 LCOM -1 | PMD Y SM |
 
 
 **Defectos entre clases – Herencia**
@@ -126,6 +129,11 @@ Javier Martín Castro
 |     C1     |     C2    |     C3      |    C4    |          C5             |         C6              |
 |------------|-----------|-------------|----------|-------------------------|-------------------------|
 |  GodClass  |    Clase  |  Canvas     |   <a href='https://github.com/FreeCol/freecol/blob/d20be439b8af2c4e11e77cfab1da4c381cb006a2/src/net/sf/freecol/client/gui/Canvas.java'>Canvas</a>     |   WMC=211, ATFD=226, TCC=10.276%  |     PMD y SourceMeter   |
+
+Luis Sáez López
+| c1             | c2    | c3   | c4                                                                                                            | c5                         | c6       |
+| -------------- | ----- | ---- | ------------------------------------------------------------------------------------------------------------- | -------------------------- | -------- |
+| Message Chains | Clase | Unit | [Unit](https://github.com/FreeCol/freecol/blob/sf-auto-merge/src/net/sf/freecol/common/model/Unit.java#L1626) | Grado 2 Cbo – 71 RFC - 534 | PMD Y SM |
 
 **Defectos entre clases- Adecuación al cambio**
 
